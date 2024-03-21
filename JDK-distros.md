@@ -7,3 +7,4 @@ all you need about Java SDKs
 https://developers.redhat.com/products/openjdk/download
 
 # [Liberica JDK](https://bell-sw.com/pages/downloads/)
+- [Distro in container](https://bell-sw.com/libericajdk-containers/)

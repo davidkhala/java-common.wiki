@@ -18,6 +18,7 @@ In the Spring framework, you have to build configurations manually.
 
 
 
+# [Spring Tool Suite (STS)](https://spring.io/guides/gs/sts)
+A plugin for various IDEs: VSCode, Eclipse IDE, Eclipse Theia
 
-[Spring Tool Suite (STS)](https://spring.io/guides/gs/sts)
 

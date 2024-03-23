@@ -6,6 +6,11 @@ Spring Cloud based on spring boot. Spring cloud orchestrate services, each provi
 
 ![](https://dataflow.spring.io/static/19e89c2894aa4586aec3336ac4e6954b/5105f/arch-overview.webp)
 
+
+The Skipper Server is responsible for managing streams
+- Deploy, upgrade(blue/green), rollback stream to platform (Local, Cloud Foundry, k8s)
+- Storing the history of each stream's manifest file
+
 Integrate with Spring Cloud Stream or Spring Cloud Task
 
 # [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 

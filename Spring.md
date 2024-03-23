@@ -7,11 +7,31 @@ Spring Cloud based on spring boot. Spring cloud orchestrate services, each provi
 ![](https://dataflow.spring.io/static/19e89c2894aa4586aec3336ac4e6954b/5105f/arch-overview.webp)
 
 
+
+Common in Data Flow Server and Skipper Server
+- use OAuth 2.0 authentication or Basic authentication
+  - except: the REST endpoints (administration, management, health) and the Dashboard UI do not require authenticated access.
+- expose RESTFul endpoints
+- need to have an RDBMS installed
+  - Supported DBs: H2 (default), HSQLDB, MariaDB, Oracle, Postgresql, DB2, and MS SqlServer
+  - The schemas are automatically created when each server starts.
+
+Integrate with Spring Cloud Stream or Spring Cloud Task
+
+## Data Flow Server
+- use OAuth 2.0 authentication
+
+
+## Skipper Server
 The Skipper Server is responsible for managing streams
 - Deploy, upgrade(blue/green), rollback stream to platform (Local, Cloud Foundry, k8s)
 - Storing the history of each stream's manifest file
 
-Integrate with Spring Cloud Stream or Spring Cloud Task
+Feats
+- use OAuth 2.0 authentication
+
+
+
 
 # [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 
 

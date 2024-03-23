@@ -4,6 +4,11 @@ Spring Cloud based on spring boot. Spring cloud orchestrate services, each provi
 # Spring Boot
 - Spring boot focus on build single service
 - In Spring Boot there are default configurations that allow faster bootstrapping.
+## Feats
+- Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
+- Automatically configure Spring and 3rd party libraries whenever possible
+- Absolutely no code generation and no requirement for XML configuration
+
 
 # Spring Framework
 In the Spring framework, you have to build configurations manually. 

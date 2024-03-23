@@ -25,7 +25,7 @@ Common in Data Flow Server and Skipper Server
 Integrate with Spring Cloud Stream or Spring Cloud Task
 
 ## Data Flow Server
-- use OAuth 2.0 authentication
+Data Flow server delegates to the Skipper server to deploy long-lived applications.
 
 
 ## Skipper Server
@@ -41,6 +41,18 @@ Feats
 
 # [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 
 Use cases: Long-lived applications
+
+a programming model to simplify the writing of message-driven microservice applications that are connected to a common messaging system
+- Write core business logic which is agnostic to the specific MQ.
+- choosing a binder library among 
+  - RabbitMQ
+  - Kafka and [Kafka Streams](https://kafka.apache.org/documentation/streams/)
+  - [Amazon Kinesis](https://aws.amazon.com/kinesis/)
+  - [Google Pub/Sub](https://cloud.google.com/pubsub/docs/)
+  - Solace PubSub+
+  - [Azure Event Hubs](https://azure.microsoft.com/en-us/services/event-hubs/)
+
+
 
 # [Spring Cloud Task](https://github.com/spring-cloud/spring-cloud-task)
 Use cases: Short-lived applications

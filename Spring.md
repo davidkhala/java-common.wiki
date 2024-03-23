@@ -3,8 +3,8 @@ https://spring.io/projects
 Spring Cloud based on spring boot. Spring cloud orchestrate services, each provided by spring boot
 
 # [Spring Cloud: Data Flow](https://github.com/spring-cloud/spring-cloud-dataflow)
-Includes
-- Spring Cloud Skipper
+
+![](https://dataflow.spring.io/static/19e89c2894aa4586aec3336ac4e6954b/5105f/arch-overview.webp)
 
 Integrate with Spring Cloud Stream or Spring Cloud Task
 

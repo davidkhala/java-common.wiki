@@ -1,4 +1,10 @@
 https://spring.io/projects
+# Definitions
+
+Short-lived applications process a finite set of data and then terminate.
+
+Long-lived applications where an unbounded amount of data is consumed or produced through input(s) and/or output(s)
+
 # Spring Cloud
 Spring Cloud based on spring boot. Spring cloud orchestrate services, each provided by spring boot
 
@@ -35,7 +41,8 @@ Feats
 
 # [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 
 
-# [Spring Cloud Task](https://github.com/spring-cloud/spring-cloud-task) microservice frameworks.
+# [Spring Cloud Task](https://github.com/spring-cloud/spring-cloud-task)
+
 
 
 # Spring Boot

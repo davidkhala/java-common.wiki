@@ -6,6 +6,12 @@ Spring Cloud based on spring boot. Spring cloud orchestrate services, each provi
 Includes
 - Spring Cloud Skipper
 
+Integrate with Spring Cloud Stream or Spring Cloud Task
+
+# [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 
+
+# [Spring Cloud Task](https://github.com/spring-cloud/spring-cloud-task) microservice frameworks.
+
 
 # Spring Boot
 - Spring boot focus on build single service

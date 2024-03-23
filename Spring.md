@@ -8,11 +8,16 @@ Spring Cloud based on spring boot. Spring cloud orchestrate services, each provi
 - Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
 - Automatically configure Spring and 3rd party libraries whenever possible
 - Absolutely no code generation and no requirement for XML configuration
+## Getting started
+[spring initializr](https://start.spring.io/): scaffold of configuration
 
+[davidkhala's spring-template](https://github.com/davidkhala/spring-template)
 
 # Spring Framework
 In the Spring framework, you have to build configurations manually. 
 
-## [spring initializr](https://start.spring.io/): scaffold of configuration
 
+
+
+[Spring Tool Suite (STS)](https://spring.io/guides/gs/sts)
 

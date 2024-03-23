@@ -40,8 +40,10 @@ Feats
 
 
 # [Spring Cloud Stream](https://github.com/spring-cloud/spring-cloud-stream) 
+Use cases: Long-lived applications
 
 # [Spring Cloud Task](https://github.com/spring-cloud/spring-cloud-task)
+Use cases: Short-lived applications
 
 
 
@@ -60,6 +62,7 @@ Feats
 # Spring Framework
 In the Spring framework, you have to build configurations manually. 
 
+# Spring Batch framework
 
 # [Spring Tool Suite (STS)](https://spring.io/guides/gs/sts)
 A plugin for various IDEs: VSCode, Eclipse IDE, Eclipse Theia

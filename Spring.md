@@ -1,4 +1,5 @@
 https://spring.io/projects
+
 # Definitions
 
 Short-lived applications process a finite set of data and then terminate.
@@ -73,6 +74,8 @@ Use cases: Short-lived applications
 
 # Spring Framework
 In the Spring framework, you have to build configurations manually. 
+
+The core features of Spring Framework include Inversion-Of-Control (IoC), Dependency-Injection (DI), Aspect-Oriented-Programming (AOP),
 
 # Spring Batch framework
 

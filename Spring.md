@@ -72,6 +72,9 @@ Use cases: Short-lived applications
 
 [davidkhala's spring-template](https://github.com/davidkhala/spring-template)
 
+## Spring Boot Actuator
+To manage and monitor the Spring Boot application
+
 # Spring Framework
 In the Spring framework, you have to build configurations manually. 
 

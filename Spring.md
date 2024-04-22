@@ -1,5 +1,7 @@
 https://spring.io/projects
 
+
+
 # Definitions
 
 Short-lived applications process a finite set of data and then terminate.
@@ -86,3 +88,5 @@ The core features of Spring Framework include Inversion-Of-Control (IoC), Depend
 A plugin for various IDEs: VSCode, Eclipse IDE, Eclipse Theia
 
 
+# Refs
+- Mkyong.com has provided simple and easy-to-understand Java and Spring tutorials and code snippets since 2008.

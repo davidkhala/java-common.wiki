@@ -89,4 +89,8 @@ A plugin for various IDEs: VSCode, Eclipse IDE, Eclipse Theia
 
 
 # Refs
+
+## Mkyong.com
 - Mkyong.com has provided simple and easy-to-understand Java and Spring tutorials and code snippets since 2008.
+- A personal website with author living in Malaysia
+- See also https://github.com/mkyong/spring-boot

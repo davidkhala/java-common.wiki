@@ -8,3 +8,6 @@ https://developers.redhat.com/products/openjdk/download
 
 # [Liberica JDK](https://bell-sw.com/pages/downloads/)
 - [Distro in container](https://bell-sw.com/libericajdk-containers/)
+
+# Oracle Java
+https://www.oracle.com/java/technologies/downloads

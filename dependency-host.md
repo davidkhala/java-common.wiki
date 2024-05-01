@@ -9,3 +9,7 @@ Maven中央仓库并不支持直接发布jar包。我们需要将jar包发布到
 - 通过[Sonatype OSSRH](https://cloud.tencent.com/developer/tools/blog-entry?target=https%3A%2F%2Fcentral.sonatype.org%2Fpages%2Fossrh-guide.html&source=article&objectId=1929115)仓库来发布jar包。
 
 # JitPack.io
+
+# sonatype
+https://central.sonatype.org/publish/publish-maven/
+

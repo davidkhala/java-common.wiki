@@ -13,3 +13,4 @@ Maven中央仓库并不支持直接发布jar包。我们需要将jar包发布到
 # sonatype
 https://central.sonatype.org/publish/publish-maven/
 
+中文教程https://cloud.tencent.com/developer/article/1929115

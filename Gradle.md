@@ -1,4 +1,5 @@
-- [use the latest version of dependency](https://discuss.gradle.org/t/how-do-i-use-the-latest-version-of-dependency/4344) can be configured with version string `latest.integration`
+- [version of dependency](https://docs.gradle.org/current/userguide/single_versions.html)
+  - use the latest version: `latest.integration`, `latest.release`
  
 # build.gradle
 [`plugins{ id 'java' }`](https://docs.gradle.org/current/userguide/java_plugin.html)

@@ -13,3 +13,5 @@ Solution 1: Like BeforeAll and AfterAll: apply `@Container` annotation on Contai
 Solution 2: Apply `@Container` annotation on Containers java object declared as instance fields
 - Containers will be started and stopped for every test method.
 
+## Spring Integration
+https://github.com/davidkhala/spring-common/wiki/testcontainers-for-Spring

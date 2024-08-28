@@ -6,6 +6,7 @@ Covered Java EE specifications such as:
 
 # Limit
 - does not support JMS and EJB, so not full Java EE compliant
+  - Solution: [Apache TomEE](https://en.wikipedia.org/wiki/Apache_TomEE) is the Enterprise Edition of Apache Tomcat
 - support for clustering is limited
 - Admin console and configuration is not intuitive nor user friendly
 - Default logging and log rotation is trivial
